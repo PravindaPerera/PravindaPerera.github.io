@@ -1,1024 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pravinda Perera — engineering leader, software architect and researcher based in Austin, Texas.">
+  <meta name="theme-color" content="#090b0d">
   <title>Pravinda Perera</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/pravinda-small.jpeg" rel="icon">
-  <link href="assets/img/pravinda-small.jpeg" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <script src="navigation.js" defer></script>
 </head>
-
 <body>
-
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-
-      <div class="profile">
-        <img src="assets/img/pravinda-small.jpeg" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Pravinda Perera</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://www.linkedin.com/in/pravinda/" class="linkedin" target="_blank"><i class="bx bxl-linkedin"></i></a>
-          <a href="https://scholar.google.com/citations?user=L_dO7SQAAAAJ&hl=en&authuser=1" class="graduation" target="_blank"><i class='bx bxs-graduation' ></i></a>
-<!--          <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>-->
-<!--          <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>-->
-<!--          <a href="#" class="google-scholar"><i class="bx bxl-google-scholar"></i></a>-->
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Profile and navigation">
+      <div class="sidebar-inner">
+        <div class="profile">
+          <a class="portrait" href="#about" aria-label="Pravinda Perera, home"><img src="portrait-professional.png" alt="Portrait of Pravinda Perera" width="1254" height="1254"></a>
+          <h1>Pravinda Perera</h1>
+          <p>Engineering Director<br>Researcher in AI-Integrated Systems, Trustworthy AI &amp; Human-AI Interaction</p>
+          <div class="location"><span class="location-dot"></span>Austin, Texas, USA<img class="country-flag" src="flags/us.png" alt="" width="24" height="13" aria-hidden="true"></div>
         </div>
-      </div>
+        <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false"><span>Explore portfolio</span><span class="menu-lines" aria-hidden="true">☰</span></button>
+        <nav class="navigation" id="site-nav" aria-label="Main navigation">
+          <a href="#about" class="active" aria-current="location"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg></span><span>About Me</span></a>
+          <a href="#experience"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/></svg></span><span>Professional Experience</span></a>
 
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-<!--          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>-->
-<!--          <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>-->
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-        </ul>
-      </nav><!-- .nav-menu -->
+          <a href="#research"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3-3-7-3-10-2v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-3-1-7-1-10 2Zm0 0v14"/></svg></span><span>Research</span></a>
+          <a href="#publications"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="5" width="14" height="16" rx="2"/><path d="M17 5V3H3v15h4M10 9h8m-8 4h8m-8 4h5"/></svg></span><span>Publications</span></a>
+          <a href="#service"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M12 3l8 8h-6a2 2 0 0 1-2-2V3M8 15l2 2 4-4"/></svg></span><span>Professional and Scholarly Service</span></a>
+          <a href="#honors"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="m9 13-2 8 5-3 5 3-2-8"/><path d="m10 8 1.3 1.3L14 6.8"/></svg></span><span>Honors and Recognition</span></a>
+          <a href="#education"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c3 3 9 3 12 0v-6m4-2v7"/></svg></span><span>Education</span></a>
+          <a href="#contact"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span>Contact</span></a>
+        </nav>
+        <div class="sidebar-bottom"><div class="social-links" aria-label="Professional profiles"><a class="social-link social-linkedin" href="https://www.linkedin.com/in/pravinda/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><img src="icons/linkedin.svg" alt="" width="21" height="21"></a><a class="social-link social-googlescholar" href="https://scholar.google.com/citations?user=L_dO7SQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar (opens in a new tab)" title="Google Scholar"><img src="icons/googlescholar.svg" alt="" width="21" height="21"></a><a class="social-link social-orcid" href="https://orcid.org/0009-0004-8364-9653" target="_blank" rel="noopener noreferrer" aria-label="ORCID (opens in a new tab)" title="ORCID"><img src="icons/orcid.svg" alt="" width="21" height="21"></a><a class="social-link social-github" href="https://github.com/PravindaPerera" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub"><img src="icons/github.svg" alt="" width="21" height="21"></a></div></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="main">
+      <div class="content">
+        <section id="about" class="about" aria-labelledby="about-heading">
+          <div class="section-heading about-heading"><h2 id="about-heading">About Me</h2></div>
+          <div class="hero">
+            <div class="hero-content">
+              <h2>Engineering at scale.<br><span>Research with purpose.</span></h2>
+              <p class="intro">Engineering director and researcher with nearly a decade of experience in engineering large-scale software systems, software architecture, AI systems engineering, and human-centered computing. Most recently led the architecture, design, development, and operational reliability of large-scale digital transaction and interactive systems at Sysco, a Fortune 100 company, while also leading AI transformation initiatives across its engineering teams. This work advanced engineering teams from AI exploration and AI-assisted practices toward AI-integrated and agentic software delivery through iterative research, implementation, evaluation, feedback, and continuous improvement of the AI-enabled software development lifecycle. Alongside this industry work, pursues research focused on the reliable, trustworthy, and responsible integration of AI into software systems. Author of peer-reviewed journal and conference publications addressing AI systems and software engineering, human-AI interaction, natural language processing, and intelligent software systems, with scholarly service as a program committee member and peer reviewer for international conferences in artificial intelligence, information systems, and human-computer interaction. Integrates industry experience in leading the design and development of enterprise-scale production systems with academic research focused on engineering reliable and trustworthy AI-integrated systems, human-centered AI interaction, and responsible AI governance, assurance, and evaluation.</p>
+              <div class="hero-actions">
+                <a class="button button-dark" href="#experience">Explore my experience</a>
+                <a class="button button-outline" href="#research">Research interests</a>
+              </div>
+
+            </div>
+          </div>
+          <div class="highlights" aria-label="Career and academic highlights">
+            <article class="highlight lead"><span class="highlight-number">10<span class="suffix"> years</span></span><span class="highlight-label">Industry experience</span></article>
+            <article class="highlight"><span class="highlight-number">75+</span><span class="highlight-label">Enterprise Grade Projects</span></article>
+            <article class="highlight"><span class="highlight-number">8</span><span class="highlight-label">Published articles</span></article>
+            <article class="highlight"><span class="highlight-number">45+</span><span class="highlight-label">Citations</span></article>
+          </div>
+        </section>
+
+        <section class="section" id="experience">
+          <div class="section-heading"><h2>Professional Experience</h2><p>Building and leading enterprise-scale technology</p></div>
+          <div class="company-stack"><article class="surface company-card"><header class="company-header"><div class="company-identity"><div class="company-logo logo-sysco"><img src="logos/sysco.png" alt="Sysco Technologies, LLC logo" width="90" height="90"></div><div><h3>Sysco Technologies, LLC</h3><p class="country-label">United States<img class="country-flag" src="flags/us.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div><div class="company-tenure"><strong>Nov 2021 – Dec 2026</strong><span>5 years</span></div></header><ol class="role-timeline"><li class="role role-prominent"><div class="role-body"><h4>Associate Director, Engineering</h4></div><span class="role-date">Sep 2026 – Dec 2026</span><details class="achievement-details" open><summary>Selected accomplishments<span class="detail-toggle" aria-hidden="true"></span></summary><ul><li>Leads AI transformation across engineering teams, defining and driving a staged AI-SDLC strategy that advances teams from AI exploration and AI-assisted practices toward AI-integrated, agent-enabled, and agentic software delivery.</li><li>Directs the research, implementation, evaluation, and iterative refinement of AI-enabled software development practices, incorporating feedback from engineering teams and delivery outcomes to mature the AI-SDLC and establish scalable approaches for responsible AI adoption across the organization.</li><li>Provides engineering and architectural leadership for large-scale digital transaction and interactive systems, guiding technical strategy and delivery while maintaining system reliability, scalability, operational continuity, and production readiness.</li><li>Leads engineering excellence initiatives focused on strengthening software quality, architectural standards, operational reliability, developer productivity, and engineering practices across teams, driving continuous improvement in how software is designed, developed, delivered, and operated.</li></ul></details></li><li class="role"><div class="role-body"><h4>Engineering Manager</h4></div><span class="role-date">Jul 2022 – Aug 2026</span><details class="achievement-details"><summary>Selected accomplishments<span class="detail-toggle" aria-hidden="true"></span></summary><ul><li>Led the Sysco Commerce Sync integration channel and co-led the Ordering Engineering channel, providing engineering leadership for the architecture, design, development, operational reliability, and production support across six engineering teams comprising more than 30 engineers across the United States, Sri Lanka, and India, supporting large-scale digital transaction and interactive systems at Sysco.</li><li>Directed the engineering delivery of complex, correctness-critical capabilities for Sysco&#x27;s next-generation e-commerce platform, including ordering, invoicing, delivery tracking, marketplace, and specialty onboarding systems, while collaborating closely with engineering leadership, enterprise architecture, product management, DevOps, and site reliability engineering teams to deliver large-scale cross-functional initiatives.</li><li>Led AI adoption and AI-driven enhancements across Sysco&#x27;s Ordering and Commerce Sync integration channels, including agentic AI initiatives and AI-assisted software design and development, supporting the reliable integration of AI into enterprise-scale production systems.</li><li>Led the engineering evolution of the Sysco Shop Platform across the Ordering and Commerce Sync integration channels by designing and delivering capabilities that support specialty and marketplace ordering while maintaining platform scalability, reliability, and operational continuity. Successfully led the onboarding of five Sysco Specialty companies onto the platform, supporting Sysco&#x27;s business expansion and providing a unified next-generation e-commerce ordering experience for specialty customers.</li><li>Provided technical leadership and architectural guidance for more than 55 distributed software components while driving over 150 enterprise engineering initiatives involving large-scale distributed systems and cross-organizational collaboration.</li><li>Mentored engineering professionals through career development, coaching, succession planning, and performance evaluations, while contributing to engineering recruitment through technical interviewing and talent development.</li></ul></details></li><li class="role"><div class="role-body"><h4>Staff Software Engineer</h4></div><span class="role-date">Nov 2021 – Jun 2022</span><details class="achievement-details"><summary>Selected accomplishments<span class="detail-toggle" aria-hidden="true"></span></summary><ul><li>Led the design, development, integration, and successful production launch of the Sysco Shop Platform to onboard Sysco Canada e-commerce transactions, collaborating with enterprise engineering and U.S., Sri Lankan, and Canadian engineering teams to deliver the platform from project inception through its June 2022 production launch.</li><li>Played a pivotal role in modernizing the Shop Platform architecture by introducing event-driven Kafka-based streaming in place of traditional point-to-point integrations and implementing a GraphQL layer to enable scalable and efficient frontend-backend communication.</li><li>Made critical technical scoping, architectural, and implementation decisions in partnership with Sysco engineering leadership, helping define the technical direction and delivery strategy for Sysco&#x27;s next-generation Shop Platform.</li><li>Served as the primary U.S.-based technical owner during production rollout and hypercare, ensuring the successful migration of all Sysco Canada e-commerce transactions to the new platform while maintaining operational stability with no critical production incidents following launch.</li></ul></details></li></ol></article><article class="surface company-card"><header class="company-header"><div class="company-identity"><div class="company-logo logo-labs"><img src="logos/sysco-labs-gradient.png" alt="Sysco LABS Technologies logo" width="90" height="90"></div><div><h3>Sysco LABS Technologies</h3><p class="country-label">Sri Lanka<img class="country-flag" src="flags/lk.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div><div class="company-tenure"><strong>Mar 2017 – Present</strong><span>9 years 9 months</span></div></header><p class="assignment-note">Career progression at Sysco LABS continued during the international assignment with Sysco Technologies, LLC in the United States.</p><ol class="role-timeline"><li class="role role-prominent"><div class="role-body"><h4>Associate Director, Engineering</h4><span class="assignment-label">International assignment progression</span></div><span class="role-date">Sep 2026 – Present</span><details class="achievement-details" open><summary>Selected accomplishments<span class="detail-toggle" aria-hidden="true"></span></summary><ul><li>Leads AI transformation across engineering teams, defining and driving a staged AI-SDLC strategy that advances teams from AI exploration and AI-assisted practices toward AI-integrated, agent-enabled, and agentic software delivery.</li><li>Directs the research, implementation, evaluation, and iterative refinement of AI-enabled software development practices, incorporating feedback from engineering teams and delivery outcomes to mature the AI-SDLC and establish scalable approaches for responsible AI adoption across the organization.</li><li>Provides engineering and architectural leadership for large-scale digital transaction and interactive systems, guiding technical strategy and delivery while maintaining system reliability, scalability, operational continuity, and production readiness.</li><li>Leads engineering excellence initiatives focused on strengthening software quality, architectural standards, operational reliability, developer productivity, and engineering practices across teams, driving continuous improvement in how software is designed, developed, delivered, and operated.</li></ul></details></li><li class="role"><div class="role-body"><h4>Software Architect</h4><span class="assignment-label">International assignment progression</span></div><span class="role-date">Aug 2024 – Aug 2026</span></li><li class="role"><div class="role-body"><h4>Associate Software Architect</h4><span class="assignment-label">International assignment progression</span></div><span class="role-date">Jul 2022 – Jul 2024</span></li><li class="role"><div class="role-body"><h4>Senior Technical Lead</h4></div><span class="role-date">Aug 2021 – June 2022</span></li><li class="role"><div class="role-body"><h4>Technical Lead</h4></div><span class="role-date">Sep 2020 – Jul 2021</span></li><li class="role"><div class="role-body"><h4>Associate Technical Lead</h4></div><span class="role-date">Aug 2019 – Aug 2020</span></li><li class="role"><div class="role-body"><h4>Senior Software Engineer</h4></div><span class="role-date">Dec 2018 – Jul 2019</span></li><li class="role"><div class="role-body"><h4>Software Engineer</h4></div><span class="role-date">Mar 2017 – Nov 2018</span></li></ol><details class="achievement-details"><summary>Selected accomplishments<span class="detail-toggle" aria-hidden="true"></span></summary><ul><li>Progressed through successive technical and engineering leadership roles from Software Engineer to Senior Technical Lead, and subsequently to Associate Software Architect, Software Architect, and Associate Director during a long-term international assignment with Sysco Technologies, LLC, reflecting sustained technical excellence, leadership, and increasing engineering responsibilities.</li><li>Led the architectural evolution and modernization of Sysco Delivery through a major backend re-architecture affecting more than 20 distributed services, while providing technical leadership for scalable enterprise applications.</li><li>Architected and developed the AI-based Expected Time of Arrival (ETA) prediction engine for the Sysco Delivery platform, integrating machine learning and mathematical models to improve prediction accuracy by 15–20%, reduce prediction windows, and enhance the reliability of large-scale logistics operations.</li><li>Led the international expansion of the Sysco Delivery platform by delivering the first multi-country deployment across the United States and Canada within Sysco&#x27;s Customer Experience division, providing architectural and engineering leadership to design and implement enterprise-scale capabilities supporting scalability, authentication, internationalization, and cross-system integration.</li><li>Provided architectural and engineering leadership for the evolution of Sysco Shop from an ordering application into an enterprise-scale integrated e-commerce platform supporting real-time delivery tracking, AI-based expected arrival time predictions, invoicing, and enterprise operational services.</li><li>Directed engineering teams responsible for highly scalable distributed systems capable of processing approximately 320,000 deliveries per minute while maintaining production reliability and operational continuity across mission-critical enterprise applications.</li><li>Provided technical leadership and architectural guidance across more than 30 distributed software components while driving over 100 engineering initiatives involving large-scale systems and cross-organizational collaboration.</li><li>Led engineering teams recognized with Engineering Excellence Hall of Fame awards in two consecutive annual company award cycles, reflecting sustained delivery, technical quality, and organizational impact.</li><li>Mentored software engineers and technical leads through coaching, delegation of responsibilities, leadership development, and succession planning, building sustainable engineering leadership to ensure continuity during organizational growth.</li></ul></details></article><article class="surface company-card"><header class="company-header"><div class="company-identity"><div class="company-logo logo-ifs"><img src="logos/ifs-brand.webp" alt="IFS R&amp;D International logo" width="90" height="90"></div><div><h3>IFS R&amp;D International</h3><p class="country-label">Sri Lanka<img class="country-flag" src="flags/lk.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div><div class="company-tenure"><strong>Oct 2015 – Apr 2016</strong><span>6 months · Internship</span></div></header><ol class="role-timeline"><li class="role"><div class="role-body"><h4>Software Engineering Intern</h4></div><span class="role-date">Oct 2015 – Apr 2016</span><details class="achievement-details" open><summary>Selected accomplishments<span class="detail-toggle" aria-hidden="true"></span></summary><ul><li>Designed and developed, as part of a two-engineer team, a prototype Treasury Suite module for the IFS Applications enterprise ERP platform within the Research and Development division, translating requirements from the internal finance organization into a functional enterprise software prototype for evaluation and future product integration.</li><li>Contributed throughout the full software development lifecycle, including requirements analysis, technical design, implementation, testing, code reviews, defect resolution, and product demonstrations to engineering leadership and product stakeholders.</li></ul></details></li></ol></article></div>
+        </section>
+
+
+        <section class="section" id="research">
+          <div class="section-heading"><h2>Research</h2><p>Bridging academic inquiry and real-world engineering</p></div>
+
+          <h3 class="subheading research-affiliation-title">Research Affiliations</h3>
+          <div class="company-stack research-affiliation">
+            <article class="surface company-card">
+              <header class="company-header">
+                <div class="company-identity"><div class="company-logo logo-ut"><img src="logos/ut-austin.png" alt="The University of Texas at Austin shield" width="266" height="266"></div><div><h3>HALO Lab, The University of Texas at Austin</h3><p class="country-label">Austin, Texas, United States<img class="country-flag" src="flags/us.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div>
+                <div class="company-tenure"><strong>Feb 2026 – Present</strong></div>
+              </header>
+              <ol class="role-timeline"><li class="role role-prominent"><div class="role-body"><h4>External Research Collaborator</h4></div><span class="role-date">Feb 2026 – Present</span><details class="achievement-details" open><summary>Research contributions<span class="detail-toggle" aria-hidden="true"></span></summary><ul><li>Conducted research on reliable AI-integrated software architectures for correctness-critical systems and evaluation and validation approaches for trustworthy AI-integrated systems, contributing to research on conversational breakdown and repair in constraint-heavy LLM-based architectures that resulted in a peer-reviewed publication at the ACM Conference on Conversational User Interfaces (CUI ’26).</li><li>Investigated how users perceive, trust, adapt to, and interact with AI-integrated systems, contributing to research examining how interaction modality shapes users’ perceptions of conversational agents, resulting in a peer-reviewed paper published in the proceedings of the 14th International Conference on Human-Agent Interaction (HAI 2026).</li><li>Collaborates on ongoing research focused on developing reliable architectural and governance approaches for AI-integrated systems, investigating how users perceive, trust, adapt to, and interact with these systems, and developing standardized evaluation and validation frameworks for assessing system reliability, governance, and human-centered performance.</li></ul></details></li></ol>
+            </article>
+          </div>
+          <h3 class="subheading">Current Research</h3><div class="surface research-intro research-current"><div><ul><li>Engineering Reliable and Trustworthy AI-Integrated Systems</li><li>Human-Centered AI Interaction, Trust, and Responsible Deployment</li><li>Evaluation and Validation Frameworks for Trustworthy AI-Integrated Systems</li></ul></div><span class="research-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7c-3-3-7-3-10-2v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-3-1-7-1-10 2Zm0 0v14"/></svg></span></div><h3 class="subheading">Research Areas</h3><div class="tiles research-tiles"><article class="tile teal"><span class="tile-icon research-area-icon" aria-hidden="true"><svg viewBox="0 0 34 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><path d="M2 24v-3a6 6 0 0 1 12 0v3M17 6h12a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H17m4 4h6m-3-4v4M24 9v2m-4 1h8v5h-8z"/><path d="M22 14.5h.1m3.8 0h.1M13 12h4m-2-2 2 2-2 2"/></svg></span><h3>Human-Centered Computing &amp; AI Interaction</h3><p>Human-Centered AI, Human-Computer Interaction (HCI), Human-AI Interaction</p></article><article class="tile violet"><span class="tile-icon research-area-icon" aria-hidden="true"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="18" height="14" rx="4"/><path d="M17 3v4m-7 7h.1m6.9 0h.1m7.9 0h.1M5 12v5m24-5v5M12 25l-4 3 4 3m10-6 4 3-4 3m-3-6-4 6"/><path d="M13 17h8"/></svg></span><h3>AI Systems &amp; Software Engineering</h3><p>AI Systems Engineering, Software Engineering for AI Systems, Software Architecture, Trustworthy AI Systems, Large Language Models (LLMs), Agentic AI Systems</p></article><article class="tile blue"><span class="tile-icon research-area-icon" aria-hidden="true"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2 29 6v10c0 7-5 11-12 15C10 27 5 23 5 16V6l12-4Z"/><rect x="9" y="8" width="16" height="10" rx="3"/><path d="M17 5v3M13 13h.1m7.8 0h.1M13 23l2.5 2.5L22 20"/></svg></span><h3>Responsible AI &amp; AI Assurance</h3><p>AI Governance and Responsible AI, AI Assurance and Evaluation, AI Ethics</p></article></div>
+        </section>
+
+        <section class="section" id="publications">
+          <div class="section-heading"><h2>Peer-Reviewed Publications</h2><p>Research spanning human-centered computing, AI system reliability, software architecture, natural language processing, and data mining and analytics.</p></div>
+          <div class="publication-filters" role="group" aria-label="Filter publications" hidden><button type="button" class="publication-filter" data-filter="all" aria-pressed="true">All<span>8</span></button><button type="button" class="publication-filter" data-filter="journal" aria-pressed="false">Journal Articles<span>2</span></button><button type="button" class="publication-filter" data-filter="conference" aria-pressed="false">Conference Papers<span>6</span></button></div><p class="visually-hidden" aria-live="polite" id="publication-status"></p><div class="publication-group" data-category="journal"><h3 class="subheading">Journal Articles</h3><div class="surface publication-list"><article class="publication"><div><h4>TheAnalyzer: Clustering-Based System for Improving Business Productivity by Analyzing User Profiles to Enhance Human-Computer Interaction</h4><p class="publication-authors">Nanayakkara, D. S. A., &amp; <strong>Perera, K. J. P. G.</strong></p><p class="publication-venue">World Academy of Science, Engineering and Technology, International Journal of Computer and Information Engineering, 17(10), 573–582.</p></div><span class="year">2023</span></article><article class="publication"><div><h4>Automated Query Generation for Complex Event Processing: A Shapelets, Parallel Coordinates, and Clustering Based Approach</h4><p class="publication-authors">Navagamuwa, R. N., <strong>Perera, K. J. P. G.</strong>, Sally, M. R. M. J., Prashan, L. A. V. N., &amp; Bandara, H. M. N. D.</p><p class="publication-venue">International Journal of Computing and Digital Systems, 6(4), 185–195.</p></div><span class="year">2017</span></article></div></div><div class="publication-group" data-category="conference"><h3 class="subheading">Conference Papers</h3><div class="surface publication-list"><article class="publication"><div><h4>Modality Matters: How Interaction Modality Shapes Older Adults’ Perceptions of Conversational Agents</h4><p class="publication-authors">Nanayakkara, S., <strong>Perera, K. J. P. G.</strong>, &amp; Huff, E. W., Jr.</p><p class="publication-venue">In Proceedings of the 14th International Conference on Human-Agent Interaction (HAI ’26) (Article 21, pp. 178-187).</p></div><span class="year">2026</span></article><article class="publication"><div><h4>Conversational Breakdown and Repair in Constraint-Heavy LLM-Based Architectures: A Trace-Based Taxonomy and Architectural Analysis for Reliable CUI Systems</h4><p class="publication-authors"><strong>Perera, K. J. P. G.</strong>, Nanayakkara, S. S., &amp; Huff, E. W., Jr.</p><p class="publication-venue">In Proceedings of the 8th ACM Conference on Conversational User Interfaces (CUI ’26) (Article 20, pp. 1-18).</p></div><span class="year">2026</span></article><article class="publication"><div><h4>StratGenius: Natural Language Processing-Based System to Determine Effective Influencer Marketing Strategies</h4><p class="publication-authors">Nanayakkara, D. S. A., &amp; <strong>Perera, K. J. P. G.</strong></p><p class="publication-venue">In Proceedings of the 2023 IEEE 2nd Industrial Electronics Society Annual On-Line Conference (ONCON) (pp. 1-6).</p></div><span class="year">2023</span></article><article class="publication"><div><h4>A Rule-Based System for Automated Generation of Serverless-Microservices Architecture</h4><p class="publication-authors"><strong>Perera, K. J. P. G.</strong>, &amp; Perera, I.</p><p class="publication-venue">In Proceedings of the 2018 IEEE International Systems Engineering Symposium (ISSE) (pp. 1-8).</p></div><span class="year">2018</span></article><article class="publication"><div><h4>TheArchitect: A Serverless-Microservices Based High-Level Architecture Generation Tool</h4><p class="publication-authors"><strong>Perera, K. J. P. G.</strong>, &amp; Perera, I.</p><p class="publication-venue">In Proceedings of the 2018 IEEE/ACIS 17th International Conference on Computer and Information Science (ICIS) (pp. 204-210).</p></div><span class="year">2018</span></article><article class="publication"><div><h4>Shapelets and Parallel Coordinates Based Automated Query Generation for Complex Event Processing</h4><p class="publication-authors">Navagamuwa, R. N., <strong>Perera, K. J. P. G.</strong>, Sally, M. R. M. J., Prashan, L. A. V. N., &amp; Bandara, H. M. N. D.</p><p class="publication-venue">In Proceedings of the 2016 IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData) (pp. 846-853).</p></div><span class="year">2016</span></article></div></div>
+        </section>
+
+
+        <section class="section" id="service">
+          <div class="section-heading"><h2>Professional and Scholarly Service</h2></div>
+          <div class="company-stack">
+            <article class="surface content-card">
+              <header class="content-card-header"><span class="content-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M12 3l8 8h-6a2 2 0 0 1-2-2V3M8 15l2 2 4-4"/></svg></span><div><h3>Program Committee Member</h3><p>AAAI/ACM Conference on AI, Ethics, and Society (AIES 2026)</p></div></header>
+              <ul class="content-bullets"><li>Invited to serve on the Program Committee for the AAAI/ACM Conference on AI, Ethics, and Society (AIES 2026), contributing to the peer-review process for research at the intersection of artificial intelligence, ethics, governance, and public policy.</li><li>Evaluated submitted manuscripts for originality, technical quality, significance, and methodological rigor, contributing to the quality and integrity of the conference&#x27;s scientific peer-review process.</li></ul>
+            </article>
+            <article class="surface content-card">
+              <header class="content-card-header"><span class="content-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4zM16 4v5h4M8 12h8m-8 4h4"/><path d="m14 18 2 2 5-5"/></svg></span><div><h3>Peer Review Activities</h3><p>Peer Reviewer – International Peer-Reviewed Conferences</p></div></header>
+              <ul class="content-bullets"><li>Served as a peer reviewer for 10 research manuscripts submitted to internationally recognized conferences spanning artificial intelligence, human-computer interaction, conversational AI, information systems, and software engineering.</li><li>Evaluated research manuscripts for originality, technical quality, methodological rigor, significance, and scholarly contribution, supporting the quality and integrity of the international peer-review process.</li></ul>
+              <div class="conferences"><h4>Conferences Served</h4><ul><li>International Conference on Information Systems (ICIS 2026)</li><li>ACM Conversational User Interfaces (CUI 2026)</li><li>ACM International Conference on Human-Agent Interaction (HAI 2026)</li><li>Americas Conference on Information Systems (AMCIS 2026)</li><li>ACM Interaction Design and Children (IDC 2026)</li></ul></div>
+            </article>
+            <article class="surface content-card">
+              <header class="content-card-header"><span class="content-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21v-3a7 7 0 0 1 14 0v3M3 12h3m12 0h3"/></svg></span><div><h3>Professional Affiliations</h3><p>Association for Computing Machinery (ACM)</p></div></header>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="honors">
+          <div class="section-heading"><h2>Honors and Recognition</h2></div>
+          <h3 class="subheading">Scholarly Recognition</h3>
+          <div class="surface recognition-list"><article class="recognition-item"><div class="recognition-main"><h4>Best Paper Award</h4><p class=recognition-context>ICMSCHI 2023 · XVII International Conference on Multimedia Systems and Computer-Human Interaction</p><p>Received for the paper &quot;The Analyzer: Clustering Based System for Improving Business Productivity by Analyzing User Profiles to Enhance Human Computer Interaction&quot;, recognizing its scholarly contribution and overall excellence among accepted conference papers.</p></div><span class=year>2023</span></article><article class="recognition-item"><div class="recognition-main"><h4>Complimentary ACM Professional Membership</h4><p class=recognition-context>Association for Computing Machinery (ACM)</p><p>Awarded by the Association for Computing Machinery (ACM) in recognition of published scholarly contributions to the ACM community.</p></div><span class=year>2026–2027</span></article></div>
+          <h3 class="subheading">Professional Recognition</h3>
+          <div class="surface recognition-list"><article class="recognition-item"><div class="recognition-main"><h4>Sysco LABS Technologies Hall of Fame – First Runner-up</h4><p class=recognition-context>Empowering Customer Experience with ML</p><p>Awarded for engineering excellence in architecting and developing AI-driven machine learning and mathematical prediction models that significantly improved the accuracy and frequency of delivery arrival-time predictions, enhancing the customer experience for the enterprise-scale Sysco Delivery platform.</p></div><span class=year>2019</span></article><article class="recognition-item"><div class="recognition-main"><h4>Sysco LABS Technologies Hall of Fame – Second Runner-up</h4><p class=recognition-context>Sysco Delivery</p><p>Awarded for engineering excellence in evolving the Sysco Delivery platform into Sysco&#x27;s first multi-country customer experience application by leading its international deployment across the United States and Canada, including architectural enhancements for enterprise-scale delivery tracking, AI-powered delivery predictions, and advanced operational capabilities.</p></div><span class=year>2020</span></article><article class="recognition-item"><div class="recognition-main"><h4>Sysco LABS Technologies Customer First Value Award</h4><p class=recognition-context>CX Vertical – Cheers Team</p><p>Recognized for generating measurable business value through the successful delivery of customer-focused engineering solutions for the CX Vertical - Cheers Team.</p></div><span class="year">2020</span></article><article class="recognition-item"><div class="recognition-main"><h4>Sysco LABS Technologies Special Recognition Award</h4><p class=recognition-context>Sysco Shop enterprise e-commerce platform</p><p>Awarded for engineering excellence and technical contributions to the successful development of the Sysco Shop enterprise e-commerce platform.</p></div><span class="year">2020</span></article><article class="recognition-item"><div class="recognition-main"><h4>CAKE LABS (now Sysco LABS Technologies) IoT Hackathon – First Runner-up</h4><p>Member of a four-engineer team recognized for developing &quot;SHuSHer,&quot; an IoT-enabled real-time noise detection and alert system integrating embedded sensing devices, a web-based monitoring interface, and mobile push notifications to support facility management in environments such as libraries and examination halls.</p></div><span class=year>2016</span></article></div>
+        </section>
+
+        <section class="section" id="education">
+          <div class="section-heading"><h2>Education</h2><p>Academic foundation in computer science and engineering</p></div>
+          <div class="company-stack education-stack"><article class="surface company-card education-card"><header class="company-header"><div class="company-identity"><div class="company-logo logo-uom"><img src="logos/uom.png" alt="University of Moratuwa, Sri Lanka logo" width="90" height="90"></div><div><h3>Master of Science (Major Component of Research)</h3><p class="country-label">University of Moratuwa, Sri Lanka<img class="country-flag" src="flags/lk.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div><div class="company-tenure"><strong>Jul 2017 – Mar 2020</strong><span>Awarded Mar 2020</span></div></header><div class="education-body"><h4>Computer Science and Engineering</h4><p>Specialization: Software Architecture</p></div></article><article class="surface company-card education-card"><header class="company-header"><div class="company-identity"><div class="company-logo logo-uom"><img src="logos/uom.png" alt="University of Moratuwa, Sri Lanka logo" width="90" height="90"></div><div><h3>Bachelor of the Science of Engineering (Honors)</h3><p class="country-label">University of Moratuwa, Sri Lanka<img class="country-flag" src="flags/lk.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div><div class="company-tenure"><strong>Jun 2013 – Feb 2017</strong><span>Awarded Apr 2017</span></div></header><div class="education-body"><h4>Computer Science and Engineering</h4><div class="education-achievements"><span class="honors">First Class Honors</span><span class="honors">CGPA: 3.76</span></div><p>Dean’s List: 4th, 7th, and 8th semesters</p></div></article><article class="surface company-card education-card"><header class="company-header"><div class="company-identity"><div class="company-logo logo-cima"><img src="logos/cima.jpg" alt="Chartered Institute of Management Accountants (CIMA) logo" width="90" height="90"></div><div><h3>CIMA Passed Finalist</h3><p class="country-label">Chartered Institute of Management Accountants (CIMA), UK<img class="country-flag" src="flags/gb.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div><div class="company-tenure"><strong>2012 – 2015</strong><span>Awarded May 2016</span></div></header><div class="education-body"><p>Credential ID: 1-DJYMZR</p></div></article><article class="surface company-card education-card high-school-card"><header class="company-header"><div class="company-identity"><div class="company-logo logo-school"><img src="logos/st-joseph.png" alt="St. Joseph’s College crest" width="264" height="300"></div><div><h3>High School Education</h3><p class="country-label">St. Joseph’s College, Colombo 10, Sri Lanka<img class="country-flag" src="flags/lk.png" alt="" width="24" height="13" aria-hidden="true"></p></div></div><div class="company-tenure"><strong>Jan 1997 – Aug 2011</strong></div></header>
+<div class="education-body school-body">
+  <div class="school-examination">
+    <h4>GCE Advanced Level Examination, 2011</h4>
+    <p>Ranked among 40,000 students.</p>
+    <div class="school-ranks">
+      <div class="school-rank"><strong>175th</strong><span>Island rank</span></div>
+      <div class="school-rank"><strong>57th</strong><span>Colombo District rank</span></div>
+      <div class="school-rank"><strong>2.4684</strong><span>Z-score</span></div>
     </div>
-  </header><!-- End Header -->
-
-  <!-- ======= 1 - Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1>Pravinda Perera</h1>
-      <p>I'm <span class="typed" data-typed-items="An Engineering Lead, A Software Architect, A Software Engineering Scholar"></span></p>
-    </div>
-  </section><!-- End Hero -->
-
-  <main id="main">
-
-    <!-- ======= 2 - About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>About</h2>
-
-          <p>Currently providing engineering leadership to onshore and offshore engineering teams (30+ engineers) at <em><a href="https://www.sysco.com/about/company-profile/the-sysco-story" target="_blank">Sysco</a></em>.</p>
-          </br>
-          <p>Leading the engineering teams in designing, developing, and supporting a Kafka-based streaming platform, a Java/Node.js services layer, and a GraphQL-based orchestration layer, 
-            with a focus on three of the most critical domains in Sysco's next-gen e-commerce platform (USD 50B+ revenue):</p>
-            <ul style="margin-left: 40px;">
-                <li>Ordering</li>
-                <li>Third-party seller integrations</li>
-                <li>Specialty company integrations</li>
-            </ul>
-
-          <p>
-            Engineering Lead, Software Architect, and Full-Stack Developer 
-            with hands-on experience in technical leadership, people management, and product management. Proficient in frontend, backend, and data engineering, 
-            with expertise in designing, developing, and delivering scalable, reliable, and maintainable web, mobile, and machine learning-based solutions.
-          </p>
-          <br>
-          <p>
-            While working in the software engineering industry, I successfully completed my MSc in Computer Science and Engineering 
-            and actively engaged in self-driven research projects that resulted in publications and contributions to academia.
-          </p>
-        </div>
-
-        <div class="row">
-<!--          <div class="col-lg-4" data-aos="fade-right">-->
-<!--            <img src="assets/img/pravinda-small.jpeg" class="img-fluid" alt="">-->
-<!--          </div>-->
-          <div class="col-lg-12 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Software Architect &amp; Engineering Lead </h3>
-            <p class="fst-italic">
-              An inquisitive individual with multidisciplinary experiences holding an MSc & BSc (Hons) in <em><a href="https://cse.mrt.ac.lk/" target="_blank">Computer Science and Engineering from the University of Moratuwa</a></em>.
-              <em><a href="https://www.aicpa-cima.com/home" target="_blank">CIMA</a></em> passed finalist.
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-<!--                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>10 July 1992</span></li>-->
-<!--                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.example.com</span></li>-->
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+1-512-975-0005</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Austin, Texas, USA</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Experience:</strong> <span>7+ Years</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-<!--                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>30</span></li>-->
-                  <li><i class="bi bi-chevron-right"></i> <strong>MSc:</strong> <span>Master of Science (MSc) - Computer Science and Engineering</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>BSc:</strong> <span>Bachelor's Degree (BSc) Honours - Computer Science and Engineering</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>pravinda92@gmail.com</span></li>
-                </ul>
-              </div>
-            </div>
-            <p>
-              Previously held the responsibility of leading the engineering team building Sysco Delivery; 
-              the delivery tracking platform of the world’s largest broadline food distributor. 
-              I provided technical and architectural leadership, to the engineering team, for the development of web and mobile-based delivery applications 
-              as well as the design and development of the complex delivery time prediction models at Sysco, 
-              which have been effectively used to predict Sysco delivery arrival times for deliveries happening in both the US and Canada.
-            </p>
-            <p>
-              Played a key role in leading the engineering and architectural discussions with Sysco Canada, Sysco's specialty companies, and Core Enterprise teams.
-              Led engineering teams in designing and developing products, accounts, and personalization features for Sysco Shop to support its launch in Canada 
-              as well as to onboard Sysco's specialty companies to Sysco Shop Platform.
-            </p>
-          </div>
-        </div>
-
+  </div>
+  <div class="school-activities">
+    <div><h4>Prefectship</h4><ul><li>Senior Steward</li><li>Junior Prefect</li></ul></div>
+    <div><h4>Extracurricular Activities</h4><ul>
+      <li>College Debating Team Leader, 2010/2011</li>
+      <li>Secretary of the College Science Society, 2010/2011</li>
+      <li>Secretary of the College Sinhala Literary Union, 2010/2011</li>
+      <li>President of the Sinhala Debating Society, 2010/2011</li>
+      <li>Member of the College English &amp; Sinhala Debating Teams</li>
+    </ul></div>
+  </div>
+</div></article></div>
+        </section>
+        <section class="section" id="contact">
+          <div class="contact-card"><div><h2>Let's connect.</h2><p>Engineering, research and meaningful technological innovation.</p></div><div class="contact-details"><a class="contact-link" href="mailto:pravinda92@gmail.com"><span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span>pravinda92@gmail.com</span></a><a class="contact-link" href="tel:+15129755113"><span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z"/></svg></span><span>+1 (512) 975-5113</span></a></div></div>
+        </section>
+        <footer><p>Copyright © 2026 Pravinda Perera. All rights reserved.</p></footer>
       </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= 3 - Facts Section ======= -->
-    <section id="facts" class="facts">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Professional Accomplishments</h2>
-<!--          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>-->
-        </div>
-
-        <div class="row no-gutters">
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <i class="bi bi-laptop"></i>
-              <span data-purecounter-start="0" data-purecounter-end="7" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Years of Experience</strong></p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="count-box">
-              <i class="bi bi-people"></i>
-              <span data-purecounter-start="0" data-purecounter-end="30" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Direct Reports</strong></p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="70" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Enterprise Grade Projects</strong></p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
-            <div class="count-box">
-              <i class="bi bi-award"></i>
-              <span data-purecounter-start="0" data-purecounter-end="7" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Scholarly Articles & Awards</strong></p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Facts Section -->
-
-    <!-- ======= 4 - Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-<!--          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>-->
-        </div>
-
-        <div class="row skills-content">
-
-          <div class="col-lg-6" data-aos="fade-up">
-
-            <div class="progress">
-              <span class="skill">Engineering Leadership<i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Software Architecture<i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Database Modeling<i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-
-            <div class="progress">
-              <span class="skill">Software Engineering <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Coaching & Mentoring <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Scholarly Research & Development <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Skills Section -->
-
-    <!-- ======= 5 - Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-<!--          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>-->
-        </div>
-
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Summary</h3>
-            <div class="resume-item pb-0">
-              <h4>Pravinda Perera</h4>
-              <p>
-                <em>
-                  I am a self-motivated, energetic, and inquisitive individual currently leading 3 engineering teams, with a total of 30+ onshore and offshore
-                  software engineers at
-                  <a href="https://www.sysco.com/about/company-profile/the-sysco-story" target="_blank">Sysco</a>.
-                </em>
-              </p>
-              <ul>
-                <li>Austin, Texas, USA</li>
-                <li>1-512-975-0005</li>
-                <li>pravinda92@gmail.com</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>MSc by Research in Computer Science & Engineering</h4>
-              <h5>2017 - 2020</h5>
-              <p><em>University of Moratuwa - Sri Lanka</em></p>
-              <!-- <ul>
-                <li> Specialized in Software Architecture.</li>
-              </ul> -->
-            </div>
-            <div class="resume-item">
-              <h4>BSc Engineering (Hons) in Computer Science & Engineering</h4>
-              <h5>2013 - 2017</h5>
-              <p><em>University of Moratuwa - Sri Lanka</em></p>
-              <ul>
-                <li> CGPA: 3.76 (First Class) </li>
-                <li> Admitted to Dean’s list in 4th, 7th & 8th semesters </li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Charted Institute of Management Accountants</h4>
-              <h5>2012 - 2016</h5>
-              <p><em>CIMA</em></p>
-              <ul>
-                <li> CIMA Passed Finalist </li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Primary & Secondary Education</h4>
-              <h5>1998 - 2011</h5>
-              <p><em>St.Joseph’s College, Colombo 10</em></p>
-              <ul>
-                <li> GCE Advance Level Examination - 3 ’A’ distinctions | Z score - 2.4684 </li>
-                <li> GCE Ordinary Level Examination - 9 ’A’ distinctions </li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Professional Experience</h3>
-
-            <div class="resume-item">
-              <h4>Engineering Lead & Software Architect</h4>
-              <h5>August 2024 - Present</h5>
-              <p><em><a href="https://www.linkedin.com/company/sysco/about/" target="_blank">Sysco</a> - United States</em></p>
-              <ul>
-                <li>
-                  Currently providing technical and architectural leadership to onshore and offshore engineering teams (30+ engineers) at Sysco. 
-                </li>
-                <li>
-                  Responsibilities include designing, developing, and supporting a Kafka-based streaming platform, a Java/Node.js services layer, 
-                  and a GraphQL-based orchestration layer, with a focus on three of the most critical domains within Sysco's next-gen e-commerce platform: 
-                  <ul style="margin-left: 40px;">
-                    <li>Ordering</li>
-                    <li>Third-party seller integrations</li>
-                    <li>Specialty company integrations</li>
-                </ul>
-                </li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Engineering Lead & Associate Software Architect</h4>
-              <h5>July 2022 - July 2024</h5>
-              <p><em><a href="https://www.linkedin.com/company/sysco/about/" target="_blank">Sysco</a> - United States</em></p>
-              <ul>
-                <li>
-                  Provided technical and architectural leadership to onshore and offshore engineering teams (30+ engineers) at Sysco.
-                </li>
-                <li>
-                  Responsibilities included designing, developing, and supporting a Kafka-based streaming platform, a Java/Node.js services layer, 
-                  and a GraphQL-based orchestration layer, for Accounts, Products, Inventory and Personalization domains within Sysco's next-gen e-commerce platform.
-                </li>
-                <!-- <li>Currently managing & providing technical & architectural leadership for onshore and offshore engineering teams (31 engineers)
-                  at Sysco, working towards internationalizing Sysco Shop application (process around USD 30B orders) which is the next-gen e-commerce platform for Sysco.</li>
-                <li>Leading the engineering & architectural discussions with Sysco Canada, Sysco speciality companies, and Core Enterprise Teams in internationalizing Sysco Shop application.</li>
-                <li>Leading the personalization initiative in transforming Sysco Shop with personalized content.</li>
-                <li>Providing architectural guidance to the teams on all design and implementation work.</li>
-                <li>Design, develop, manage and support 20+ components, including Kafka-based consumers, Java Spring Boot services, GraphQL, NodeJS, and React components.</li>
-                <li>Manage engineers and teams in the United States, Canada, Sri Lanka and India for multiple major initiatives.</li> -->
-<!--                <li>Contributed to the recruitment process by conducting 25+ engineering interviews during the past 6 months.</li>-->
-<!--                <li>Conducts bi-weekly one-on-one discussions with each team member and 10+ performance appraisals annually.</li>-->
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Senior Technical Lead</h4>
-              <h5>August 2021 - June 2022</h5>
-              <p><em><a href="https://www.linkedin.com/company/sysco/about/" target="_blank">Sysco</a> - United States</em></p>
-              <ul>
-                <li>
-                  Provided technical leadership to a team of 8 engineers at Sysco, building a Kafka-based streaming solution to onboard Sysco Canada and 
-                  Sysco's specialty companies to the Sysco Shop application.
-                </li>
-                <!-- <li>Managed & provided technical & architectural leadership for two engineering teams (total of 21 engineering direct reports) at Sysco, working towards
-                  internationalizing & personalizing Sysco Shop application (process around USD 30B orders).</li>
-                <li>Designed, developed, managed and supported 15+ components, including Kafka-based consumers, Java Spring Boot services, GraphQL, NodeJS, and React components.</li>                <li>Led the engineering & architectural discussions with Sysco Canada and Core Enterprise Teams in launching Sysco Shop application in Canada.</li>
-                <li>One of the key contributors to the Sysco-Shop platform technical & architectural designs
-                  (designing the graphQL based data orchestration layer, downstream microservices, Shop platform data layer, kafka based consumers).</li> -->
-<!--                <li>Conducted bi-weekly one-on-one discussions with each team member.</li>-->
-<!--                <li>Contributed to the recruitment process by conducting 15+ engineering interviews.</li>-->
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Technical Lead / Associate Technical Lead</h4>
-              <h5>August 2019 - July 2021</h5>
-              <p><em><a href="https://www.linkedin.com/company/syscolabssl/about/" target="_blank">Sysco LABS Technologies</a> - Sri Lanka</em></p>
-              <ul>
-                <li>
-                  Provided technical leadership to a team of 11 engineers in internationalizing the Sysco Delivery application by rolling it out to Canada. 
-                  This was the first multi-country (US & Canada) application developed by Sysco LABS Sri Lanka.
-                </li>
-                <li>
-                  Led the team to improve the accuracy of the Sysco Delivery arrival time prediction engine by 15%-20% while reducing the prediction window size by 20%.
-                </li>
-                <li>
-                  Directly worked with the Vice President – Engineering for Sysco LABS Sri Lanka on a major backend re-architecture (20+ Java/Node.js components) 
-                  for the Sysco Delivery application. 
-                  Evolved the system to process around 320,000 deliveries per minute without any performance issues.
-                </li>
-                <!-- <li>Managed & provided technical & architectural leadership for a team of 11 engineers at Sysco LABS Technologies working towards
-                  transforming Sysco Shop application to an e-commerce application as well as Sysco Delivery application feature enhancements.</li>
-                <li>Designed, developed, managed & supported 34 services including Java, NodeJS & Python microservices, react web application & react native mobile application.</li> -->
-                <!--                <li>Conducted bi-weekly one-on-one discussions with each team member.</li>-->
-                <!--                <li>Contributed to the recruitment process by conducting 15+ engineering interviews.</li>-->
-              </ul>
-            </div>
-
-            <!-- <div class="resume-item">
-              <h4>Engineering Manager & Technical Lead</h4>
-              <h5>September 2020 - July 2021</h5>
-              <p><em><a href="https://www.linkedin.com/company/syscolabssl/about/" target="_blank">Sysco LABS Technologies</a> - Sri Lanka</em></p>
-              <ul>
-                <li> Led the project of internationalizing Sysco Delivery application by rolling it out to Canada.
-                  This was the first multi-country (US & Canada) application developed by Sysco LABS Technologies - Customer Experience division.</li>
-                <li> Key owner for all technical discussions with Sysco Canada engineering team.</li>
-                <li> Owned & contributed to complex tech designs including - internationalizing Sysco Delivery application by launching it in US & Canada,
-                  enhancing Sysco Delivery prediction engine to handle skips and delays, and Okta-based authentication for Sysco Delivery.</li>
-                <li> Led the engineering team to build the required infrastructure to process over 320,000 deliveries per minute,
-                  without causing any high/critical production issues.</li>
-                <li> Provided technical & architectural leadership to improve the accuracy of Sysco Delivery arrival time prediction by 15%-20% while reducing
-                  the prediction window size by 20%.</li>
-                <li> Provided technical leadership in transforming Sysco Shop application from an ordering application to a complete e-commerce solution by integrating delivery,
-                  invoice, and product information associated with customers active delivery.</li>
-                <li>
-                As a manager facilitated direct report's career growth by creating higher responsibilities/leadership opportunities for 3 engineers while expanding the team from 8-12 members.
-                </li>
-                <li> 
-                 Conducted bi-weekly one-on-one discussions with each team member - discussed issues they are undergoing, discussed training needs and provided career guidance and effective feedback.
-                </li>
-               <li> Conducts bi-weekly one-on-one discussions with each team member and 20+ performance appraisals annually. 4 promotion recommendations were provided for year 20/21 and got approved.</li>
-               <li> Built/trained a second-level leadership (DEV and QE leads) to make sure once I take up my new role (moving to the United States), the Sysco Delivery team will function without any impact.</li>
-               <li> Led the team to become the second runner-up in the 2020 engineering hall of fame awards.</li>
-               <li> Provided my contributions to the recruitment process by conducting over 15+ engineering interviews.</li>
-              </ul>
-            </div> -->
-
-            <!-- <div class="resume-item">
-              <h4>Engineering Manager & Associate Technical Lead</h4>
-              <h5>August 2019 - August 2020</h5>
-              <p><em><a href="https://www.linkedin.com/company/syscolabssl/about/" target="_blank">Sysco LABS Technologies</a> - Sri Lanka</em></p>
-              <ul>
-                <li> Successfully managed and provided technical leadership in performing a major backend re-architecture impacting 20+ components.
-                  Directly worked with the Head of Engineering for Sysco LABS Technologies - Customer Experience division on the re-architecture initiative
-                  while leading the team to complete the re-architecture initiative (re-architect the system to process around 320,000 deliveries every minute).</li>
-                <li> Designed and developed the delivery Expected Time of Arrival (ETA) prediction engine for Sysco Delivery
-                  platform which contained Machine Learning (ML) and mathematical models to predict: the time spent by a driver in each restaurant,
-                  and travel time between two locations.</li>
-                <li> As the most experienced engineer, I presented my architectural & technical analysis on the required API(s), and
-                  configurations that were necessary to launch Sysco Delivery in Canada.</li>
-               <li> As a manager facilitated career growth by creating higher responsibilities/leadership opportunities for 2 engineers while expanding the team from 6-8 members.</li>
-
-
-               <li> Conducted bi-weekly one-on-one discussions with each team member - discussed issues they are undergoing, discussed training needs and provided career guidance and effective feedback.</li>
-               <li> Conducts bi-weekly one-on-one discussions with each team member and 15+ performance appraisals annually. 3 promotion recommendations were provided for year 19/20 and got approved.</li>
-               <li> Led the team to become the first runner-up in the 2019 engineering hall of fame awards.</li>
-               <li> Provided my contributions to the recruitment process by conducting over 10+ engineering interviews.</li>
-              </ul>
-            </div> -->
-
-            <div class="resume-item">
-              <h4>Senior Software Engineer / Software Engineer</h4>
-              <h5>April 2017 - July 2019</h5>
-              <p><em><a href="https://www.linkedin.com/company/syscolabssl/about/" target="_blank">Sysco LABS Technologies</a> - Sri Lanka</em></p>
-              <ul>
-                <li>
-                  Developed the Sysco Delivery application. Served as a key contributor in changing the persistent data storage 
-                  from DynamoDB to MongoDB and implementing several critical functionalities.
-                </li>
-                <li>
-                  Key contributor in building Sysco Commission Calculator and Account Receivable Views for Sysco Shop web application. 
-                  React-based frontend development and Java/Node.js-based backend development.
-                </li>
-                <!-- <li> Designed and developed Sysco Delivery web application. This application tracks over 65,000 deliveries daily.</li>
-                <li> Key contributor on changing Sysco Delivery application's persistent data storage from DynamoDB to MongoDB.</li>
-                <li> Key contributor on transforming the Sysco Delivery application with features beyond delivery tracking.</li>
-                <li> Key contributor on exposing Sysco Delivery APIs to empower 7 different Sysco applications.</li>
-                <li> As a cost-saving initiative worked on optimizing Sysco Delivery AWS and Mongo DB Atlas managed service resources to
-                  save over USD 3000 monthly.</li>
-                <li> Provided effective production support for Sysco Delivery web and mobile applications.</li> -->
-              </ul>
-            </div>
-
-            <!-- <div class="resume-item">
-              <h4>Senior Software Engineer</h4>
-              <h5>December 2018 - July 2019</h5>
-              <p><em><a href="https://www.linkedin.com/company/syscolabssl/about/" target="_blank">Sysco LABS Technologies</a> - Sri Lanka</em></p>
-              <ul>
-                <li> Designed and developed Sysco Delivery web application. This application tracks over 65,000 deliveries daily.</li>
-                <li> Key contributor on changing Sysco Delivery application's persistent data storage from DynamoDB to MongoDB.</li>
-                <li> Key contributor on transforming the Sysco Delivery application with features beyond delivery tracking.</li>
-                <li> Key contributor on exposing Sysco Delivery APIs to empower 7 different Sysco applications.</li>
-                <li> As a cost-saving initiative worked on optimizing Sysco Delivery AWS and Mongo DB Atlas managed service resources to
-                  save over USD 3000 monthly.</li>
-                <li> Provided effective production support for Sysco Delivery web and mobile applications.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Software Engineer</h4>
-              <h5>April 2017 - November 2018</h5>
-              <p><em><a href="https://www.linkedin.com/company/syscolabssl/about/" target="_blank">Sysco LABS Technologies</a> - Sri Lanka</em></p>
-              <ul>
-                <li> Key contributor in building Sysco Commission Calculator and Account Receivable Views for Sysco Shop web application.
-                  A React-based frontend development and Java/Node JS based backend development.</li>
-                <li> Key contributor in developing the deliveries, invoices and messages-related functionalities for Sysco Delivery mobile application.
-                  Contributed to React Native-based frontend development and Java/Node JS based backend development.</li>
-                <li> Contributed to enabling web socket-based live location updates to be shown on the map in the Sysco Delivery mobile app.</li>
-                <li> Key contributor on the initiative of moving from Sysco Legacy AWS account to Sysco GO Account.
-                  Sysco Delivery was the first project to make this move.</li>
-                <li> Provided effective production support for Sysco Shop and Sysco Delivery mobile applications.</li>
-              </ul>
-            </div> -->
-
-            <div class="resume-item">
-              <h4>Software Engineering Intern</h4>
-              <h5>October 2015 - April 2016</h5>
-              <p><em><a href="https://www.linkedin.com/company/ifs/about/" target="_blank">IFS R&D International (Pvt) Ltd</a> - Sri Lanka</em></p>
-              <ul>
-                <li> Research-based project - developed a treasury suite component for IFS Applications.</li>
-              </ul>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            
-            <h3 class="resume-title">Research Publications</h3>
-            <div class="resume-item">
-              <h4>StratGenius: Natural Language Processing-Based System To Determine Effective Influencer Marketing Strategies</h4>
-              <h5>December 2023, United States</h5>
-              <p><em>2023 IEEE 2nd Industrial Electronics Society Conference</em></p>
-              <ul>
-                <li> Published in:<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L_dO7SQAAAAJ&authuser=1&citation_for_view=L_dO7SQAAAAJ:LK8CI43ZvvMC" target="_blank">
-                  2023 IEEE 2nd Industrial Electronics Society Conference</a></li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>The Analyzer: Clustering Based System for Improving Business Productivity by Analyzing User Profiles to Enhance Human-Computer Interaction</h4>
-              <h5>October 23-24, 2023, Houston, United States</h5>
-              <p><em>ICMSCHI 2023: 17th International Conference on Multimedia Systems and Computer-Human Interaction</em></p>
-              <ul>
-                <li> Published in:<a href="https://publications.waset.org/10013306/pdf" target="_blank">
-                  World Academy of Science, Engineering and Technology International Journal of Computer and Information Engineering Vol:17, No:10, 2023</a></li>
-                <li> Awarded: Best Paper</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>TheArchitect: A Serverless-Microservices Based High-level Architecture Generation Tool</h4>
-              <h5>June, 2018, Singapore</h5>
-              <p><em>2018 IEEE/ACIS 17th International Conference on Computer and Information Science (ICIS)</em></p>
-              <ul>
-                <li> Published in:<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L_dO7SQAAAAJ&authuser=1&citation_for_view=L_dO7SQAAAAJ:U_HPUtbDl20C" target="_blank">
-                  2018 IEEE/ACIS 17th International Conference on Computer and Information Science (ICIS)</a></li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>A Rule-based System for Automated Generation of Serverless-Microservices Architecture</h4>
-              <h5>October 1-3, 2018, Italy</h5>
-              <p><em>2018 IEEE International Systems Engineering Symposium</em></p>
-              <ul>
-                <li> Published in:<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L_dO7SQAAAAJ&authuser=1&citation_for_view=L_dO7SQAAAAJ:LgRImbQfgY4C" target="_blank">
-                  2018 IEEE International Systems Engineering Symposium (ISSE)</a></li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Automated Query Generation for Complex Event Processing: A Shapelets, Parallel Coordinates, and Clustering Based Approach</h4>
-              <h5>July, 2017</h5>
-              <p><em>International Journal of Computing and Digital Systems</em></p>
-              <ul>
-                <li> Published in:<a href="https://pdfs.semanticscholar.org/b0cd/ae061955590d07634a161e838ff30a1aeaf1.pdf" target="_blank">
-                  International Journal of Computing and Digital Systems Vol:6, No:04, 2017</a></li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Shapelets and Parallel Coordinates Based Automated Query Generation for Complex Event Processing</h4>
-              <h5>December 16-18, 2016, Chengdu, China</h5>
-              <p><em>2016 IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData)</em></p>
-              <ul>
-                <li> Published in:<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L_dO7SQAAAAJ&authuser=1&citation_for_view=L_dO7SQAAAAJ:Ade32sEp0pkC" target="_blank">
-                  2016 IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData)</a></li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Skills</h3>
-            <div class="resume-item">
-              <h4>Programming</h4>
-              <h5>Node JS</h5>&nbsp;<h5>Java</h5>&nbsp;<h5>GraphQL</h5>&nbsp;<h5>React</h5>&nbsp;<h5>React Native</h5>
-              <br>
-              <h5>Python</h5>&nbsp;<h5>PHP</h5>&nbsp;<h5>C</h5>&nbsp;<h5>C#</h5>&nbsp;<h5>PL/SQL</h5>&nbsp;<h5>TypeScript</h5>
-            </div>
-
-            <div class="resume-item">
-              <h4>Technologies & Tools</h4>
-              <h5>AWS</h5>&nbsp;<h5>Kafka</h5>&nbsp;<h5>Apollo Studio</h5>&nbsp;<h5>Scikit-learn</h5>
-              <br>
-              <h5>Spring</h5>&nbsp;<h5>Dropwizard</h5>&nbsp;<h5>Symfony</h5>&nbsp;<h5>Expo</h5>&nbsp;<h5>Selenium</h5>&nbsp;<h5>K6</h5>
-              <br>
-              <h5>Maven</h5>&nbsp;<h5>Gradle</h5>&nbsp;<h5>Git</h5>&nbsp;<h5>GitHub</h5>&nbsp;<h5>Bitbucket</h5>&nbsp;<h5>JFrog</h5>
-              <br>
-              <h5>Docker</h5>&nbsp;<h5>Rancher</h5>&nbsp;<h5>Jenkins</h5>&nbsp;<h5>GoCD</h5>&nbsp;<h5>Dynatrace</h5>&nbsp;<h5>Datadog</h5>
-              <br>
-              <h5>MySQL</h5>&nbsp;<h5>MongoDB</h5>&nbsp;<h5>PostgreSQL</h5>&nbsp;<h5>DynamoDB</h5>&nbsp;<h5>Firebase</h5>
-              <br>
-              <h5>SQLite</h5>&nbsp;<h5>Redis</h5>&nbsp;<h5>pgAdmin</h5>
-              <br>
-              <h5>Apigee</h5>&nbsp;<h5>Swagger</h5>&nbsp;<h5>Keras</h5>&nbsp;<h5>Jupyter Notebook</h5>&nbsp;<h5>Postman</h5>
-              <br>
-              <h5>Figma</h5>&nbsp;<h5>Jira</h5>&nbsp;<h5>Trello</h5>&nbsp;<h5>Confluence</h5>
-            </div>
-
-            <div class="resume-item">
-              <h4>Other</h4>
-              <h5>Leadership & Team Management</h5>&nbsp;<h5>Technical Competence</h5>&nbsp;<h5>Project Management</h5>&nbsp;<h5>Communication Skills</h5>&nbsp;<h5>Stakeholder Management</h5>&nbsp;
-              <h5>Strategic Thinking</h5>&nbsp;<h5>Adaptability</h5>&nbsp;<h5>Decision-Making</h5>&nbsp;<h5>Empathy & Emotional Intelligence</h5>&nbsp;<h5>Mentoring and Coaching</h5>&nbsp;<h5>Customer Focus</h5>
-            </div>
-
-            
-
-            <h3 class="resume-title">Awards</h3>
-            <div class="resume-item">
-              <h4><p><em><a href="https://drive.google.com/file/d/1zvS2IbmGGT3k9gNpaaloo3Mp35kO3K5Z/view?usp=sharing" target="_blank">Best Paper Award
-              </a></em></p>ICMSCHI 2023: 17th International Conference on Multimedia Systems and Computer-Human Interaction</h4>
-              <h5>October 23-24, 2023, Houston, United States</h5>
-              <p><em>Awarded "Best Paper" for <a href="https://publications.waset.org/10013306/theanalyzer-clustering-based-system-for-improving-business-productivity-by-analyzing-user-profiles-to-enhance-human-computer-interaction" target="_blank">
-                The Analyzer: Clustering Based System for Improving Business Productivity by Analyzing User Profiles to Enhance Human-Computer Interaction</a></em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4><p><em><a href="https://syscolabs.lk/" target="_blank">Sysco LABS Technologies</a></em></p> HOF Awards 2020 - 2nd runner-up</h4>
-              <h5>2020</h5>
-              <p><em>Hall of Fame Awards - 2nd runner-up award for Sysco Delivery application</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4><p><em><a href="https://syscolabs.lk/" target="_blank">Sysco LABS Technologies</a></em></p> Customer First Award</h4>
-              <h5>2020</h5>
-              <p><em>Customer First Award for Sysco Delivery application</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4><p><em><a href="https://syscolabs.lk/" target="_blank">Sysco LABS Technologies</a></em></p> HOF Awards 2020 - 1st runner-up</h4>
-              <h5>2019</h5>
-              <p><em>Hall of Fame Awards - 1st runner-up award for Sysco Delivery application</em></p>
-            </div>
-
-            <div class="resume-item">
-              <h4><p><em><a href="https://syscolabs.lk/" target="_blank">Sysco LABS Technologies</a></em></p>  IoT HaCKATHON 2017 - 1st runner-up</h4>
-              <h5>2017</h5>
-              <p><em>Member of the team placed 1st runner-up</em></p>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= 6 - Portfolio Section ======= -->
-<!--    <section id="portfolio" class="portfolio section-bg">-->
-<!--      <div class="container">-->
-
-<!--        <div class="section-title">-->
-<!--          <h2>Portfolio</h2>-->
-<!--          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>-->
-<!--        </div>-->
-
-<!--        <div class="row" data-aos="fade-up">-->
-<!--          <div class="col-lg-12 d-flex justify-content-center">-->
-<!--            <ul id="portfolio-flters">-->
-<!--              <li data-filter="*" class="filter-active">All</li>-->
-<!--              <li data-filter=".filter-app">App</li>-->
-<!--              <li data-filter=".filter-card">Card</li>-->
-<!--              <li data-filter=".filter-web">Web</li>-->
-<!--            </ul>-->
-<!--          </div>-->
-<!--        </div>-->
-
-<!--        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-app">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 1"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-web">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-app">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-card">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-web">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 2"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-app">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 3"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-card">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-card">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--          <div class="col-lg-4 col-md-6 portfolio-item filter-web">-->
-<!--            <div class="portfolio-wrap">-->
-<!--              <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="">-->
-<!--              <div class="portfolio-links">-->
-<!--                <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>-->
-<!--                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>-->
-<!--              </div>-->
-<!--            </div>-->
-<!--          </div>-->
-
-<!--        </div>-->
-
-<!--      </div>-->
-<!--    </section>-->
-    <!-- End Portfolio Section -->
-
-    <!-- ======= 7 - Services Section ======= -->
-<!--    <section id="services" class="services">-->
-<!--      <div class="container">-->
-
-<!--        <div class="section-title">-->
-<!--          <h2>Services</h2>-->
-<!--          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>-->
-<!--        </div>-->
-
-<!--        <div class="row">-->
-<!--          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">-->
-<!--            <div class="icon"><i class="bi bi-briefcase"></i></div>-->
-<!--            <h4 class="title"><a href="">Lorem Ipsum</a></h4>-->
-<!--            <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident</p>-->
-<!--          </div>-->
-<!--          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">-->
-<!--            <div class="icon"><i class="bi bi-card-checklist"></i></div>-->
-<!--            <h4 class="title"><a href="">Dolor Sitema</a></h4>-->
-<!--            <p class="description">Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat tarad limino ata</p>-->
-<!--          </div>-->
-<!--          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">-->
-<!--            <div class="icon"><i class="bi bi-bar-chart"></i></div>-->
-<!--            <h4 class="title"><a href="">Sed ut perspiciatis</a></h4>-->
-<!--            <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur</p>-->
-<!--          </div>-->
-<!--          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">-->
-<!--            <div class="icon"><i class="bi bi-binoculars"></i></div>-->
-<!--            <h4 class="title"><a href="">Magni Dolores</a></h4>-->
-<!--            <p class="description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>-->
-<!--          </div>-->
-<!--          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">-->
-<!--            <div class="icon"><i class="bi bi-brightness-high"></i></div>-->
-<!--            <h4 class="title"><a href="">Nemo Enim</a></h4>-->
-<!--            <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque</p>-->
-<!--          </div>-->
-<!--          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">-->
-<!--            <div class="icon"><i class="bi bi-calendar4-week"></i></div>-->
-<!--            <h4 class="title"><a href="">Eiusmod Tempor</a></h4>-->
-<!--            <p class="description">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi</p>-->
-<!--          </div>-->
-<!--        </div>-->
-
-<!--      </div>-->
-<!--    </section>-->
-    <!-- End Services Section -->
-
-    <!-- ======= 8 - Testimonials Section ======= -->
-<!--    <section id="testimonials" class="testimonials section-bg">-->
-<!--      <div class="container">-->
-
-<!--        <div class="section-title">-->
-<!--          <h2>Testimonials</h2>-->
-<!--          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>-->
-<!--        </div>-->
-
-<!--        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">-->
-<!--          <div class="swiper-wrapper">-->
-
-<!--            <div class="swiper-slide">-->
-<!--              <div class="testimonial-item" data-aos="fade-up">-->
-<!--                <p>-->
-<!--                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
-<!--                  Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.-->
-<!--                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
-<!--                </p>-->
-<!--                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">-->
-<!--                <h3>Saul Goodman</h3>-->
-<!--                <h4>Ceo &amp; Founder</h4>-->
-<!--              </div>-->
-<!--            </div>&lt;!&ndash; End testimonial item &ndash;&gt;-->
-
-<!--            <div class="swiper-slide">-->
-<!--              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">-->
-<!--                <p>-->
-<!--                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
-<!--                  Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.-->
-<!--                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
-<!--                </p>-->
-<!--                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">-->
-<!--                <h3>Sara Wilsson</h3>-->
-<!--                <h4>Designer</h4>-->
-<!--              </div>-->
-<!--            </div>&lt;!&ndash; End testimonial item &ndash;&gt;-->
-
-<!--            <div class="swiper-slide">-->
-<!--              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">-->
-<!--                <p>-->
-<!--                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
-<!--                  Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.-->
-<!--                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
-<!--                </p>-->
-<!--                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">-->
-<!--                <h3>Jena Karlis</h3>-->
-<!--                <h4>Store Owner</h4>-->
-<!--              </div>-->
-<!--            </div>&lt;!&ndash; End testimonial item &ndash;&gt;-->
-
-<!--            <div class="swiper-slide">-->
-<!--              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">-->
-<!--                <p>-->
-<!--                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
-<!--                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.-->
-<!--                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
-<!--                </p>-->
-<!--                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">-->
-<!--                <h3>Matt Brandon</h3>-->
-<!--                <h4>Freelancer</h4>-->
-<!--              </div>-->
-<!--            </div>&lt;!&ndash; End testimonial item &ndash;&gt;-->
-
-<!--            <div class="swiper-slide">-->
-<!--              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="400">-->
-<!--                <p>-->
-<!--                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
-<!--                  Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.-->
-<!--                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
-<!--                </p>-->
-<!--                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">-->
-<!--                <h3>John Larson</h3>-->
-<!--                <h4>Entrepreneur</h4>-->
-<!--              </div>-->
-<!--            </div>&lt;!&ndash; End testimonial item &ndash;&gt;-->
-
-<!--          </div>-->
-<!--          <div class="swiper-pagination"></div>-->
-<!--        </div>-->
-
-<!--      </div>-->
-<!--    </section>-->
-    <!-- End Testimonials Section -->
-
-    <!-- ======= 9 - Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-<!--          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>-->
-        </div>
-
-        <div class="row" data-aos="fade-in">
-
-          <!-- ======= 9 - Contact Section - Basic Contact Information Section ======= -->
-          <div class="col-lg-5 d-flex align-items-stretch">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Austin, Texas, USA</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>pravinda92@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>+1-512-975-0005</p>
-              </div>
-
-<!--              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12097.433213460943!2d-74.0062269!3d40.7101282!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xb89d1fe6bc499443!2sDowntown+Conference+Center!5e0!3m2!1smk!2sbg!4v1539943755621" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe>-->
-            </div>
-
-          </div>
-
-          <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-            <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d220448.76175248477!2d-97.92055035842498!3d30.30795405481406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b599a0cc032f%3A0x5d9b464bd469d57a!2sAustin%2C%20TX!5e0!3m2!1sen!2sus!4v1725739735750!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55027.10847142455!2d-97.83042798228703!3d30.458934826833836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644cd0fb7071da1%3A0xf52d80a4422edb20!2sJollyville%2C%20TX%2078729!5e0!3m2!1sen!2sus!4v1725740227190!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </div>
-
-
-          <!-- ======= 9 - Contact Section - Email Sending Section ======= -->
-<!--          <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">-->
-<!--            <form action="forms/contact.php" method="post" role="form" class="php-email-form">-->
-<!--              <div class="row">-->
-<!--                <div class="form-group col-md-6">-->
-<!--                  <label for="name">Your Name</label>-->
-<!--                  <input type="text" name="name" class="form-control" id="name" required>-->
-<!--                </div>-->
-<!--                <div class="form-group col-md-6">-->
-<!--                  <label for="name">Your Email</label>-->
-<!--                  <input type="email" class="form-control" name="email" id="email" required>-->
-<!--                </div>-->
-<!--              </div>-->
-<!--              <div class="form-group">-->
-<!--                <label for="name">Subject</label>-->
-<!--                <input type="text" class="form-control" name="subject" id="subject" required>-->
-<!--              </div>-->
-<!--              <div class="form-group">-->
-<!--                <label for="name">Message</label>-->
-<!--                <textarea class="form-control" name="message" rows="10" required></textarea>-->
-<!--              </div>-->
-<!--              <div class="my-3">-->
-<!--                <div class="loading">Loading</div>-->
-<!--                <div class="error-message"></div>-->
-<!--                <div class="sent-message">Your message has been sent. Thank you!</div>-->
-<!--              </div>-->
-<!--              <div class="text-center"><button type="submit">Send Message</button></div>-->
-<!--            </form>-->
-<!--          </div>-->
-
-        </div>
-
-      </div>
-    </section><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <div class="credits">
-      </div>
-    </div>
-  </footer><!-- End  Footer -->
-
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+    </main>
+  </div>
 </body>
-
 </html>
